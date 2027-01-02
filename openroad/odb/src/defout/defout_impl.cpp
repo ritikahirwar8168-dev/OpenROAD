@@ -69,7 +69,7 @@ std::vector<T*> sortedSet(dbSet<T>& to_sort)
 {
   std::vector<T*> sorted(to_sort.begin(), to_sort.end());
   std::sort(sorted.begin(), sorted.end(), [](T* a, T* b) {
-    return a->getName() < b->getName();
+    return std::strcmp(a->getConstName(), b->getConstName()) < 0;
   });
   return sorted;
 }

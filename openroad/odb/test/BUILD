@@ -254,6 +254,7 @@ PASSFAIL_TESTS = [
     "test_net",
     "test_tcl_handles",
     "test_wire_codec",
+    "write_def_name_order",
 ]
 
 ALL_TESTS = COMPULSORY_TESTS + PASSFAIL_TESTS
